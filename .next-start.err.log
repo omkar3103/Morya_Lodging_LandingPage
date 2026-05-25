@@ -1,0 +1,470 @@
+ ⚠ For production Image Optimization with Next.js, the optional 'sharp' package is strongly recommended. Run 'npm i sharp', and Next.js will use it automatically for Image Optimization.
+Read more: https://nextjs.org/docs/messages/sharp-missing-in-production
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
+ ⨯ Error: Cannot find module 'E:\Morya_Lodging\.next\server\pages\_error.js'
+Require stack:
+- E:\Morya_Lodging\node_modules\next\dist\server\require.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next-server.js
+- E:\Morya_Lodging\node_modules\next\dist\server\next.js
+- E:\Morya_Lodging\node_modules\next\dist\server\lib\start-server.js
+- E:\Morya_Lodging\node_modules\next\dist\cli\next-start.js
+    at Module._resolveFilename (node:internal/modules/cjs/loader:1090:15)
+    at E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:55:36
+    at Module._load (node:internal/modules/cjs/loader:934:27)
+    at Module.require (node:internal/modules/cjs/loader:1157:19)
+    at mod.require (E:\Morya_Lodging\node_modules\next\dist\server\require-hook.js:65:28)
+    at require (node:internal/modules/helpers:119:18)
+    at requirePage (E:\Morya_Lodging\node_modules\next\dist\server\require.js:109:84)
+    at E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:84
+    at async loadComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\load-components.js:103:26)
+    at async NextNodeServer.findPageComponentsImpl (E:\Morya_Lodging\node_modules\next\dist\server\next-server.js:714:36) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\require.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\next.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\server\\lib\\start-server.js',
+    'E:\\Morya_Lodging\\node_modules\\next\\dist\\cli\\next-start.js'
+  ]
+}
